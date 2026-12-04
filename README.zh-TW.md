@@ -1,10 +1,10 @@
 [简体中文](README.md) | **繁體中文** | [English](README.en.md)
 
-# 捕魚遊戲原始碼：多人街機捕魚與打魚遊戲平台
+# 捕魚遊戲原始碼：多人街機捕魚與打魚遊戲平台|弹头模式捕鱼
 
 `fishing-master-arcade` 是一套包含真實遊戲截图和可运行后端骨架的多人街机捕魚项目。仓库覆盖 Lua 客戶端代码、C++ 捕魚结算与房間模块、Python FastAPI 房間介面、Node.js 运营介面、MySQL 資料結構、設定样例和測試，可用于研究捕魚遊戲、打鱼遊戲、鱼机玩法、多人房間以及伺服器端权威结算。
 
-> 仓库中的生产能力、素材授权、概率設定和商业部署范围必须结合目前目錄、许可证和測試结果独立核验。README 不再把无法从仓库驗證的日活、付费率或留存目标当成已实现指标。
+> 仓库中的生产能力、素材授权、概率設定和商业部署范围必须结合目前目錄、许可证和測試结果独立核验。
 
 ## 真實產品截图
 
@@ -79,8 +79,12 @@ cd fishing-master-arcade
 
 请根据 [BACKEND-SCAFFOLD-README.md](BACKEND-SCAFFOLD-README.md)、`server-cpp/CMakeLists.txt`、`server-python/pyproject.toml` 和 `admin/package.json` 分别準備環境。仓库没有根目錄 `package.json` 或 `docker-compose.yml`，因此不应在根目錄直接執行旧版 README 中的 `npm install` 或 `docker-compose up`。
 
-## 合规与安全
+## 聯絡：
 
 部署前需要核对素材许可证、概率与随机性、獎勵经济、支付与广告、年龄限制、隐私保护、日志审计、反作弊和当地遊戲法规。生产概率必须经过模拟和独立审计，严禁把开发种子或示例設定直接用于生产環境。
 
-聯絡：Telegram `@xuzongbin001` · Email `masterai918@gmail.com` · [GitHub Issues](https://github.com/masterai-top/fishing-master-arcade/issues)
+聯絡：Telegram `@xuzongbin001` ·
+
+Email `masterai918@gmail.com` ·
+
+[GitHub Issues](https://github.com/masterai-top/fishing-master-arcade/issues)
